@@ -1,0 +1,38 @@
+# 译数 Yishu
+
+> 译数 — community preservation fork of vanna (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/vanna-ai/vanna
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docs/
+- examples/
+- frontends/
+- img/
+- notebooks/
+- papers/
+- src/
+- tests/
+
+## Key files
+- .gitattributes
+- .gitignore
+- .pre-commit-config.yaml
+- ACKNOWLEDGMENTS.md
+- CONTRIBUTING.md
+- LICENSE
+- MIGRATION_GUIDE.md
+- NOTICE
+- README.md
+- README_LEGACY.md
